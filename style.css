@@ -1,0 +1,78 @@
+body{
+    margin: 0;
+    background-color: #FFE5EC;
+    color: #FB6F92;
+    text-shadow: 0 0 1px black;
+    font-family: "EB Garamond", serif;
+}
+
+#hero{
+    width: auto;
+    height: 400px;
+    background-image: url("imagenes/fondo-img.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero h1{
+    color: white;
+    background: rgb(0, 170, 170);
+    margin-bottom: 200px;
+}
+
+#hero h3{
+    color: white;
+    background: rgb(0, 140, 140)
+}
+
+#bodi{
+    width: auto;
+    height: 350px;
+    display: flex;
+    justify-content: space-around;
+    margin: 50px auto 10px auto;
+
+}
+
+.redondel{
+    border: 3px solid black;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+#one, #two, #three{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#one h3, #two h3, #three h3{
+    max-width: 250px;
+}
+
+#footer{
+    display: flex;
+    justify-content: center;
+    background-color: #FFB3C6;
+    padding: 30px;
+    border-bottom: 8px solid #FF8FAB;
+    width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+#footer h3, h4, h5{
+   text-align: center;
+   margin-left: 10px;
+   max-height: 50px;
+   text-shadow: 0 0 3px white;
+}
+
+.logo_png{
+    width: 300px;
+    height: 200px;
+
+}
